@@ -1,13 +1,15 @@
+import recommendedIncremental from 'eslint-config-agent/recommended-incremental'
 import plugin from './src/index.js'
 
 export default [
+  ...recommendedIncremental,
   {
     files: ['src/rules/examples/**/*.js'],
     plugins: {
-      'single-export': plugin
+      'local-single-export': plugin
     },
     rules: {
-      'single-export/single-export': 'error'
+      'local-single-export/single-export': 'error'
     }
   },
   {
