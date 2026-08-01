@@ -107,6 +107,10 @@ pnpm lint
 pnpm release
 ```
 
+## See also
+
+- [moadim.io](https://moadim.io/) — loop engineering: build, schedule & run agent loops.
+
 ## License
 
 MIT
